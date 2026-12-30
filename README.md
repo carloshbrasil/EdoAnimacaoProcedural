@@ -132,7 +132,7 @@ O detalhamento teórico, a dedução analítica passo a passo e a metodologia de
 
 ## 👨‍🎓 Autoria e Contexto Acadêmico
 
-- **Autor:** Carlos Henrique Brasil Teixeira de Oliveira
+- **Autor:** Carlos Henrique Brasil 
 - **Instituição:** Instituto Federal Fluminense (IFF) — Campus Bom Jesus do Itabapoana
 - **Curso:** Bacharelado em Engenharia de Computação
 - **Disciplina:** Equações Diferenciais — *Docente: Prof. Gustavo Stênio Magnago Neitzel* (2026)
